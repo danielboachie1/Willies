@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Willies Clothing Empire</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+
+    <header>
+        <nav>
+    <div class="logo"><img src="Images/Logo.png" alt="Logo"></div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#shop">Shop Prints</a></li>
+        <li id="cart-icon">🛒 <span id="cart-count">0</span></li>
+    </ul>
+</nav>
+
+<div id="cart-sidebar" class="cart-closed">
+    <div class="cart-header">
+        <h2>Your Selections</h2>
+        <span id="close-cart">&times;</span>
+    </div>
+    <div id="cart-items">
+        </div>
+    <div class="cart-footer">
+        <button id="checkout-btn">Purchase</button>
+    </div>
+</div>
+    </header>
+
+    <section id="home" class="hero-slider">
+    <div class="slides">
+        <div class="slide active" style="background-image: url('Images/Event\ flyer.jpeg');">
+            <div class="hero-content">
+                <h1>The Empire Awaits</h1>
+                <p>Bespoke African Wear for the Modern King.</p>
+                <button class="cta-btn">View Collection</button>
+            </div>
+        </div>
+        <div class="slide" style="background-image: url('Images/Event\ flyer.jpeg');">
+            <div class="hero-content">
+                <h1>Authentic Prints</h1>
+                <p>Sourced from the heart of the continent.</p>
+                <button class="cta-btn">Select Your Fabric</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="shop" class="print-selector">
+    <h2>Choose Your Fabric</h2>
+    <p>Select a premium print to begin your custom order.</p>
+    
+    <div class="print-grid">
+        <div class="print-card">
+            <img src="Images/Ankara.jpg.jpg" alt="Ankara Pattern">
+            <h3>Royal Ankara</h3>
+            <button class="select-btn">Select Print</button>
+        </div>
+        
+        <div class="print-card">
+            <img src="Images/Kente.jpg.jpg" alt="Kente Pattern">
+            <h3>Golden Kente</h3>
+            <button class="select-btn">Select Print</button>
+        </div>
+
+        </div>
+</section>
+
+
+<section id="announcements" class="announcement-section">
+    <div class="section-title">
+        <h2>Empire Updates</h2>
+        <p>Latest styles, runway shows, and brand news.</p>
+    </div>
+
+    <div class="announcement-container">
+        <div class="news-card video-card">
+            <div class="video-wrapper">
+                <iframe src="Images/Willies video.mp4" title="Runway Show" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <div class="news-content">
+                <span class="tag">Video</span>
+                <h3>ODOGWU COLLECTION RUNWAY</h3>
+                <p>Go behind the scenes of our latest African Print showcase in Accra.</p>
+            </div>
+        </div>
+
+        <div class="news-card flyer-card">
+            <div class="flyer-img">
+                <img src="Images/Promo flyer.jpeg" alt="Limited Edition Print Release">
+            </div>
+            <div class="news-content">
+                <span class="tag">Event</span>
+                <h3>Pop-up Shop: Lagos 2026</h3>
+                <p>Join us this weekend for an exclusive look at the 'Gold Coast' series.</p>
+                <a href="#" class="read-more">Learn More →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- <h1>Experience the Empire</h1>
+        <p>Premium African Prints Tailored for Royalty.</p>
+        <button>Explore Collection</button> -->
+    </section>
+
+    <div id="measurement-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>The Perfect Fit</h2>
+        <p>Provide your measurements for a custom-tailored Empire experience.</p>
+        
+        <form id="measurement-form">
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Chest (inches)</label>
+                    <input type="number" placeholder="e.g. 40">
+                </div>
+                <div class="form-group">
+                    <label>Shoulder (inches)</label>
+                    <input type="number" placeholder="e.g. 18">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Waist (inches)</label>
+                    <input type="number" placeholder="e.g. 34">
+                </div>
+                <div class="form-group">
+                    <label>Height (ft/in)</label>
+                    <input type="text" placeholder="e.g. 5'10">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Additional Notes (e.g., preferred fit, length)</label>
+                <textarea rows="3"></textarea>
+            </div>
+
+            <button type="submit" class="submit-order-btn">Submit Custom Order</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Willies Clothing Empire</h3>
+            <p>Traditional heritage meets modern elegance.</p>
+        </div>
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#">Size Guide</a></li>
+                <li><a href="#">Shipping Policy</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Follow the Empire</h4>
+            <div class="socials">
+                <a href="#">IG</a> | <a href="#">FB</a> | <a href="#">TW</a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        &copy; 2026 Willies Clothing Empire. All Rights Reserved.
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
