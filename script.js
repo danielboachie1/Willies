@@ -118,6 +118,7 @@ const closeBtn = document.querySelector('.close-modal');
 // Open modal when checkout is clicked
 checkoutBtn.addEventListener('click', () => {
     modal.style.display = 'block';
+    modal.style.backgroundColor ='transparent';
 });
 
 // Close modal when 'X' is clicked

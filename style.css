@@ -149,8 +149,8 @@ nav ul li a:hover {
 #cart-sidebar{
     background-color: #726632;
     display: flex;
-    justify-content: center;
-    align-items: center;
+    justify-content: space-evenly;
+    /* align-items: center; */
 }
 
 .cart-item-row {
@@ -159,6 +159,13 @@ nav ul li a:hover {
     align-items: center;
     padding: 15px 0;
     border-bottom: 1px solid #eee;
+}
+
+#checkout-btn{
+    font-size: large;
+    border-radius: 25px;
+    width: 90px;
+    height: 60px;
 }
 
 .remove-item {
